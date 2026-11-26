@@ -1,0 +1,14 @@
+{
+  "name": "qiyada-drive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Qiyada (قيادة): bilingual driving school operations demo",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "dev": "node dev-server.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.43.1"
+  }
+}
